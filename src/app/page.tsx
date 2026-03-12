@@ -45,7 +45,7 @@ export default function LandingPage() {
       <div id="hero" data-section="hero">
         <HeroBillboardGallery
           title="Boost Your FiveM Server with Galaxy Script"
-          description="Custom scripts, optimized performance, endless creativity. Discover premium, secure, and fully customizable solutions for your gaming server."
+          description="Maximize server performance and keep players engaged longer. Our premium, secure, and fully customizable scripts give you the competitive edge you need to build a thriving FiveM community."
           tag="Premium Scripts"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
