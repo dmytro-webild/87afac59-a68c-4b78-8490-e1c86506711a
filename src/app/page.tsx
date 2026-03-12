@@ -10,7 +10,7 @@ import TestimonialCardThirteen from '@/components/sections/testimonial/Testimoni
 import FaqSplitMedia from '@/components/sections/faq/FaqSplitMedia';
 import ContactCenter from '@/components/sections/contact/ContactCenter';
 import FooterCard from '@/components/sections/footer/FooterCard';
-import { Crown, CreditCard, Discord, Download, Github, HelpCircle, Mail, MessageSquare, Palette, Rocket, Shield, Sparkles, Star, Twitter, Zap } from 'lucide-react';
+import { Crown, CreditCard, Download, Github, HelpCircle, Mail, MessageSquare, Palette, Rocket, Shield, Sparkles, Star, Twitter, Zap } from 'lucide-react';
 
 export default function LandingPage() {
   return (
@@ -20,7 +20,7 @@ export default function LandingPage() {
       borderRadius="rounded"
       contentWidth="small"
       sizing="mediumLarge"
-      background="noiseDiagonalGradient"
+      background="circleGradient"
       cardStyle="subtle-shadow"
       primaryButtonStyle="diagonal-gradient"
       secondaryButtonStyle="glass"
@@ -49,7 +49,7 @@ export default function LandingPage() {
           tag="Premium Scripts"
           tagIcon={Sparkles}
           tagAnimation="slide-up"
-          background={{ variant: "noiseDiagonalGradient" }}
+          background={{ variant: "radial-gradient" }}
           mediaItems={[
             {
               imageSrc: "http://img.b2bpic.net/free-vector/dashboard-user-panel-template_23-2148367678.jpg",              imageAlt: "FiveM server dashboard interface modern"
@@ -283,7 +283,6 @@ export default function LandingPage() {
           copyrightText="© 2025 Galaxy Script. All rights reserved."
           socialLinks={[
             { icon: Twitter, href: "https://twitter.com", ariaLabel: "Twitter" },
-            { icon: Discord, href: "https://discord.com", ariaLabel: "Discord" },
             { icon: Github, href: "https://github.com", ariaLabel: "GitHub" }
           ]}
         />
